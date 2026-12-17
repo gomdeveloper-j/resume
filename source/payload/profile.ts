@@ -17,10 +17,10 @@ const profile: ProfilePayload = {
     },
   ],
   headings: [
-    { value: '10년차', label: '개발 경력' },
-    { value: '2,200+', label: '3개월간 처리한 Jira 이슈' },
-    { value: '5,000+', label: '운영 기기 (MR 9차)' },
-    { value: '99.8%', label: '앱 안정성 (기존 80%)' },
+    { value: '10년', label: '총 경력' },
+    { value: 'SK 인텔릭스', label: '현 소속' },
+    { value: 'Android / AOSP', label: '직무' },
+    { value: '로보틱스 · IoT · 물류 · 커머스', label: '도메인' },
   ],
 };
 
