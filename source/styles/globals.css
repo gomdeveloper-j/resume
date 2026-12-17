@@ -778,10 +778,7 @@ li:has(> .experience-keywords) {
     height: 148px;
   }
 
-  /* 고정 버튼이 본문을 가리는 면적을 줄인다. 모바일 인쇄는 브라우저 공유 메뉴로 충분하다 */
-  .print-button {
-    display: none;
-  }
+  /* 모바일에서도 A4 출력 버튼을 노출한다 */
 }
 
 /* === Footer === */
