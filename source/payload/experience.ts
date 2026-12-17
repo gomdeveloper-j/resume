@@ -12,7 +12,7 @@ const experience: ExperiencePayload = {
           startedAt: '2025-07',
           descriptions: [
             { content: '수행사로부터 앱을 인계받아 코드 구조와 미비한 사양을 재정의, 3개월간 Jira 이슈 2,200여 건을 처리해 목표 일정에 맞춰 양산 출시' },
-            { content: '양산 이후 5,000여 대 기기를 대상으로 MR 9차까지 업데이트 수행, 주요 기능 30건 출시' },
+            { content: '운영 중인 5,000여 대 기기에 주요 기능 30건을 포함한 9번의 메이저 업데이트 수행' },
             { content: '운영 무중단 클린 아키텍처 전환으로 앱 안정성 80% → 99.8% 개선' },
             { content: '실시간 영상 스트리밍(Live View) · LLM 기반 상담 웰니스 솔루션 \'My HealthCare\' 서비스 출시' },
             { content: '기획·사양 단계부터 참여해 임원·사업부서와 사양 협의, PoC부터 서비스화까지 전담' },
