@@ -4,6 +4,8 @@ import { ProfilePayload } from '../types/profile';
 const profile: ProfilePayload = {
   disable: false,
 
+  // GitHub Pages 하위 경로(/resume)에서 서비스되므로 경로를 포함해 적는다.
+  image: '/resume/profile.png',
   name: {
     title: '정우재',
     small: '(Woojae Jeong)',
