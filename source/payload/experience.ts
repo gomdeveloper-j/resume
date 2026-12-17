@@ -8,7 +8,7 @@ const experience: ExperiencePayload = {
       title: 'SK Intellix',
       positions: [
         {
-          title: 'S/W개발팀 / 프론트 파트 리더',
+          title: '데이터플랫폼팀 / 프론트 파트 리더',
           startedAt: '2025-07',
           descriptions: [
             { content: '수행사로부터 앱을 인계받아 코드 구조와 미비한 사양을 재정의, 3개월간 Jira 이슈 2,200여 건을 처리해 목표 일정에 맞춰 양산 출시' },
