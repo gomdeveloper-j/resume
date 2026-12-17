@@ -1,6 +1,6 @@
 self.__BUILD_MANIFEST = {
   "/": [
-    "static/chunks/26edb9e4e854ddfd.js"
+    "static/chunks/bc18c88af08c192a.js"
   ],
   "/_error": [
     "static/chunks/080cbf199a557dda.js"
