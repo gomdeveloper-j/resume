@@ -1048,21 +1048,29 @@ a:focus-visible {
 
 }
 
-/* === 정우재 이력서: 수치 4개 · 하이라이트 4개에 맞춘 배치 === */
+/* === 정우재 이력서: 상단 요약 정보 · 하이라이트 4개에 맞춘 배치 === */
+/* 요약 정보는 "항목 이름 | 값" 형태의 2열 표로 정렬한다 */
 .profile-stats {
-  grid-template-columns: repeat(4, auto);
-  justify-content: space-between;
-  align-items: start;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-md) var(--space-xl);
 }
-@media screen and (min-width: 768px) {
-  .profile-stat-value {
-    white-space: nowrap;
-  }
+.profile-stat-item {
+  display: grid;
+  grid-template-columns: 4.5em 1fr;
+  align-items: baseline;
+  column-gap: var(--space-md);
+  padding: 0;
+  text-align: left;
 }
-/* 수치 대신 텍스트 정보를 담으므로 글자 크기를 줄인다 */
+.profile-stat-label {
+  order: 1;
+  font-size: var(--text-sm);
+}
 .profile-stat-value {
-  font-size: 1.2rem;
-  line-height: 1.45;
+  order: 2;
+  margin-bottom: 0;
+  font-size: 1.05rem;
+  line-height: 1.5;
   word-break: keep-all;
 }
 .highlight-section .card-grid-3 {
@@ -1070,10 +1078,14 @@ a:focus-visible {
 }
 @media screen and (max-width: 767px) {
   .profile-stats {
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: 1fr;
+    gap: var(--space-sm);
+  }
+  .profile-stats-band {
+    padding: var(--space-md) var(--space-lg);
   }
   .profile-stat-value {
-    font-size: 1.05rem;
+    font-size: 1rem;
   }
   .highlight-section .card-grid-3 {
     grid-template-columns: 1fr;
