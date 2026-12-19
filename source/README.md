@@ -4,7 +4,12 @@
 
 ## 내용 수정
 
-`payload/` 폴더의 파일만 고치면 됩니다.
+`payload/` 폴더의 파일만 고치면 됩니다. 이력서는 두 벌입니다.
+
+| 주소 | 내용 |
+| --- | --- |
+| `/resume/`, `/resume/resume_pm` | PM 관점 — `payload/*.ts` |
+| `/resume/resume_dev` | 개발자 관점 — `payload/dev/*.ts`. 학력 · 자격증 · 푸터만 PM용과 공유 |
 
 | 파일 | 내용 |
 | --- | --- |

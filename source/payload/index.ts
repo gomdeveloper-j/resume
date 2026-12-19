@@ -14,6 +14,14 @@ import footer from './footer';
 
 import { _global } from './_global';
 
+import devProfile from './dev/profile';
+import devIntroduce from './dev/introduce';
+import devHighlight from './dev/highlight';
+import devExperience from './dev/experience';
+import devProject from './dev/project';
+import devSkill from './dev/skill';
+import { _global as devGlobal } from './dev/_global';
+
 import { ProfilePayload } from '../types/profile';
 import { IntroducePayload } from '../types/introduce';
 import { HighlightPayload } from '../types/highlight';
@@ -29,7 +37,8 @@ import { FooterPayload } from '../types/footer';
 import { GlobalPayload } from '../types/global';
 import { ArticlePayload } from '../types/article';
 
-const Payload: Payload = {
+/** PM 관점 이력서 (/resume_pm, 루트) */
+export const pmPayload: ResumePayload = {
   profile,
   introduce,
   highlight,
@@ -47,7 +56,7 @@ const Payload: Payload = {
   _global,
 };
 
-interface Payload {
+export interface ResumePayload {
   profile: ProfilePayload;
   introduce: IntroducePayload;
   highlight: HighlightPayload;
@@ -65,4 +74,17 @@ interface Payload {
   _global: GlobalPayload;
 }
 
-export default Payload;
+/** 개발자 관점 이력서 (/resume_dev). 학력 · 자격증 · 푸터만 PM용과 같이 쓴다. */
+export const devPayload: ResumePayload = {
+  ...pmPayload,
+  profile: devProfile,
+  introduce: devIntroduce,
+  highlight: devHighlight,
+  experience: devExperience,
+  project: devProject,
+  skill: devSkill,
+
+  _global: devGlobal,
+};
+
+export default pmPayload;

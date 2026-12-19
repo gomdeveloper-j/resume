@@ -10,7 +10,8 @@
 
 | File | Description |
 |------|-------------|
-| `index.ts` | 모든 payload를 통합하여 단일 `Payload` 객체로 export |
+| `index.ts` | 섹션 payload를 묶어 `pmPayload`(PM용)와 `devPayload`(개발자용)로 export |
+| `dev/` | 개발자용에서만 다른 섹션 — `_global`, `profile`, `introduce`, `highlight`, `experience`, `project`, `skill`. 학력 · 자격증 · 푸터만 PM용과 공유 |
 | `_global.ts` | 전역 설정 — headTitle, favicon, OG tags, JSON-LD SEO |
 | `profile.ts` | 프로필 — 이미지, 이름, 연락처, 공지, 통계, CTA 버튼 |
 | `experience.ts` | 경력 목록 — 회사, 포지션, 기간, 설명, 스킬 키워드 |
