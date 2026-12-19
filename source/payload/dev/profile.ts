@@ -6,9 +6,9 @@ const profile: ProfilePayload = {
   tagline: 'Android Developer',
   headings: [
     { value: '10년', label: '총 경력' },
-    { value: '80% → 99.8%', label: '앱 안정성' },
-    { value: '9회', label: '정기 배포' },
     { value: 'SK 인텔릭스', label: '현 소속' },
+    { value: 'Android · AOSP', label: '직무' },
+    { value: '로보틱스 · IoT · 물류 · 커머스', label: '도메인' },
   ],
 };
 

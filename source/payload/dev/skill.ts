@@ -1,5 +1,6 @@
 import { SkillPayload } from '../../types/skill';
 
+// 분류와 항목은 피그마 이력서 SKILLS 그대로다.
 const skill: SkillPayload = {
   disable: false,
   skills: [
@@ -10,32 +11,18 @@ const skill: SkillPayload = {
         { title: 'Jetpack Compose' },
         { title: 'Coroutines' },
         { title: 'Hilt' },
-        { title: 'Room' },
       ],
     },
     {
-      category: '앱 구조 설계 · 안정성',
-      items: [
-        { title: 'Clean Architecture' },
-        { title: 'MVVM' },
-        { title: 'Multi-Module' },
-        { title: 'Gradle Convention Plugin' },
-        { title: 'R8' },
-      ],
+      category: '앱 구조 설계 및 안정성 개선',
+      items: [{ title: 'Clean Architecture' }, { title: 'MVVM' }, { title: 'Multi-Module' }],
     },
     {
       category: '하드웨어 연동',
-      items: [
-        { title: 'BLE' },
-        { title: 'Wi-Fi' },
-        { title: 'QR Scan' },
-        { title: 'MQTT' },
-        { title: 'WebRTC' },
-        { title: 'AOSP' },
-      ],
+      items: [{ title: 'BLE' }, { title: 'Wi-Fi' }, { title: 'QR Scan' }, { title: 'MQTT' }],
     },
     {
-      category: '앱 배포 · 운영',
+      category: '앱 배포 및 운영',
       items: [
         { title: 'Google Play' },
         { title: 'App Store' },
@@ -45,11 +32,7 @@ const skill: SkillPayload = {
       ],
     },
     {
-      category: '보안',
-      items: [{ title: 'Play Integrity' }, { title: '루팅 · Frida 탐지' }, { title: 'DB 암호화' }],
-    },
-    {
-      category: '협업 · 태스크 관리',
+      category: '협업 및 태스크 관리',
       items: [
         { title: 'Git' },
         { title: 'GitLab' },
@@ -61,14 +44,7 @@ const skill: SkillPayload = {
     },
     {
       category: '기타 개발 경험',
-      items: [
-        { title: 'Java' },
-        { title: 'Swift' },
-        { title: 'Flutter' },
-        { title: 'React' },
-        { title: 'Spring Boot' },
-        { title: 'Embedded C' },
-      ],
+      items: [{ title: 'Java' }, { title: 'Swift' }, { title: 'React' }, { title: 'Spring Boot' }],
     },
   ],
 };
